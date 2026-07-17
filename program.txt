@@ -1,0 +1,15 @@
+var delay = 0.5;
+var goal = clock() + delay;
+
+var count = 0;
+
+while (true) {
+  var now = clock();
+  if (now > goal) {
+    count = count + 1;
+    wipe();
+    print "hi";
+    print count;
+    goal = clock() + delay;
+  }
+}
